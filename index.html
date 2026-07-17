@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Bryce — Wildlife & Critters on TikTok</title>
+<meta name="description" content="Bryce finds the critters living in your backyard and beyond. Frogs, bugs, snakes, and everything wild. Follow along on TikTok.">
+<link rel="canonical" href="{{LIVE_URL}}">
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Bryce">
+<meta property="og:title" content="Bryce — Wildlife & Critters on TikTok">
+<meta property="og:description" content="Finding the critters living in your backyard and beyond. Follow along on TikTok.">
+<meta property="og:url" content="{{LIVE_URL}}">
+<meta property="og:image" content="{{LIVE_URL}}/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bryce out finding wildlife">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bryce — Wildlife & Critters on TikTok">
+<meta name="twitter:description" content="Finding the critters living in your backyard and beyond.">
+<meta name="twitter:image" content="{{LIVE_URL}}/share.jpg">
+<meta name="theme-color" content="#14231a">
+
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Public+Sans:wght@400;500;700&family=Spline+Sans+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Bryce",
+  "url": "{{LIVE_URL}}",
+  "description": "Wildlife and critter content creator. Finds and films the animals living in backyards and the wild.",
+  "knowsAbout": ["Wildlife", "Herpetology", "Nature", "Backyard animals"],
+  "sameAs": ["https://www.tiktok.com/@b.a.t.exotics"]
+}
+</script>
+
+<style>
+  :root{
+    --pine:#14231a; --spruce:#22392c; --moss:#6b8f5e; --paper:#f3eee2;
+    --amber:#c97b3c; --pond:#3d6b74; --ink:#101a13;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:"Public Sans",system-ui,sans-serif; line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{width:min(1120px,92vw); margin-inline:auto}
+  .tag{
+    font-family:"Spline Sans Mono",monospace; font-size:.72rem; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--amber);
+  }
+  a{color:inherit}
+  .skip{position:absolute;left:-999px;top:0;background:var(--amber);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:0}
+  :focus-visible{outline:3px solid var(--amber); outline-offset:3px}
+
+  /* reveal: transform-only, visible without JS / reduced-motion */
+  .rise{transform:translateY(16px); transition:transform .6s ease}
+  .in{transform:none}
+  @media (prefers-reduced-motion:reduce){.rise{transform:none;transition:none}}
+
+  /* ---- HERO ---- */
+  header.hero{
+    background:
+      radial-gradient(120% 80% at 80% -10%, #2f4d3a 0%, var(--pine) 55%);
+    color:var(--paper); padding:2rem 0 5rem; position:relative; overflow:hidden;
+  }
+  .topbar{display:flex; justify-content:space-between; align-items:center; padding-top:.5rem}
+  .mark{font-family:"Fraunces",serif; font-weight:900; font-size:1.15rem; letter-spacing:.02em}
+  .navlink{font-family:"Spline Sans Mono",monospace; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; opacity:.8}
+  .hero-grid{display:grid; grid-template-columns:1.4fr .9fr; gap:2rem; margin-top:3.2rem; align-items:end}
+  h1{
+    font-family:"Fraunces",serif; font-weight:900; line-height:.95;
+    font-size:clamp(2.8rem,8vw,6.2rem); letter-spacing:-.01em;
+  }
+  h1 em{font-style:italic; color:var(--moss)}
+  .lede{max-width:46ch; margin-top:1.4rem; font-size:1.12rem; opacity:.92}
+  .specimen{
+    border:1px solid rgba(243,238,226,.28); border-radius:14px; padding:1.1rem 1.2rem;
+    background:rgba(16,26,19,.35);
+  }
+  .specimen dl{display:grid; grid-template-columns:auto 1fr; gap:.5rem 1rem; margin-top:.7rem}
+  .specimen dt{font-family:"Spline Sans Mono",monospace; font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; opacity:.6}
+  .specimen dd{font-weight:700}
+  .cta-row{display:flex; flex-wrap:wrap; gap:.8rem; margin-top:2rem}
+  .btn{
+    display:inline-flex; align-items:center; gap:.5rem; font-weight:700;
+    padding:.85rem 1.4rem; border-radius:999px; text-decoration:none; font-size:1rem;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--amber); color:#1a1109}
+  .btn-ghost{border:1.5px solid rgba(243,238,226,.4); color:var(--paper)}
+
+  /* ---- SECTION SHELL ---- */
+  section{padding:5rem 0}
+  .eyebrow{display:flex; align-items:center; gap:.8rem; margin-bottom:1.2rem}
+  .eyebrow::after{content:""; height:1px; flex:1; background:currentColor; opacity:.2}
+  h2{font-family:"Fraunces",serif; font-weight:600; font-size:clamp(1.9rem,4.5vw,3rem); line-height:1.05; letter-spacing:-.01em}
+
+  /* ---- ABOUT (field notes) ---- */
+  .about{background:var(--paper)}
+  .notes{display:grid; grid-template-columns:1fr 1fr; gap:2.5rem; margin-top:1.5rem}
+  .notes p{font-size:1.08rem; max-width:52ch}
+  .field-card{
+    border:1px solid rgba(16,26,19,.15); border-left:4px solid var(--moss);
+    border-radius:0 12px 12px 0; padding:1.2rem 1.3rem; background:#fbf9f3;
+  }
+  .field-card h3{font-family:"Fraunces",serif; font-size:1.15rem; margin-bottom:.35rem}
+
+  /* ---- LATEST FINDS ---- */
+  .finds{background:var(--spruce); color:var(--paper)}
+  .finds .eyebrow{color:var(--paper)}
+  .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem; margin-top:1.8rem}
+  .find{
+    aspect-ratio:9/14; border-radius:16px; position:relative; overflow:hidden;
+    background:linear-gradient(180deg,#2f4d3a,#14231a); border:1px solid rgba(243,238,226,.18);
+    display:flex; flex-direction:column; justify-content:flex-end; padding:1.1rem;
+  }
+  .find .tag{color:var(--moss)}
+  .find p{font-family:"Fraunces",serif; font-size:1.25rem; margin-top:.3rem}
+  .find::before{content:"▶"; position:absolute; top:1rem; right:1.1rem; opacity:.5; font-size:.9rem}
+  .finds .note{margin-top:1.6rem; font-family:"Spline Sans Mono",monospace; font-size:.75rem; letter-spacing:.08em; opacity:.7}
+
+  /* ---- FOLLOW CTA ---- */
+  .follow{background:var(--pine); color:var(--paper); text-align:center}
+  .follow h2{font-size:clamp(2.2rem,6vw,4rem)}
+  .follow p{max-width:40ch; margin:1rem auto 2rem; opacity:.9; font-size:1.1rem}
+
+  footer{background:var(--ink); color:var(--paper); padding:3rem 0}
+  .foot{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem}
+  .foot .tag{opacity:.7}
+
+  @media (max-width:760px){
+    .hero-grid{grid-template-columns:1fr}
+    .notes{grid-template-columns:1fr}
+    .grid3{grid-template-columns:1fr}
+    .navlink{display:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <span class="mark">Bryce</span>
+      <span class="navlink">Field log · Est. wild</span>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <span class="tag">Backyard naturalist · TikTok</span>
+        <h1>I find what's <em>living</em> in your backyard.</h1>
+        <p class="lede">Frogs under the porch. Bugs on the leaves. Snakes in the creek. I go outside, find the wild stuff most people walk past, and show you up close.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://www.tiktok.com/@b.a.t.exotics">Follow on TikTok</a>
+          <a class="btn btn-ghost" href="#about">See what I do</a>
+        </div>
+      </div>
+      <aside class="specimen" aria-label="Field card">
+        <span class="tag">Field card</span>
+        <dl>
+          <dt>Handle</dt><dd>@b.a.t.exotics</dd>
+          <dt>Beat</dt><dd>Wildlife &amp; critters</dd>
+          
+          <dt>Best find</dt><dd>Ask me sometime</dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="eyebrow tag">01 · The field notes</div>
+    <h2>Nature is closer than you think.</h2>
+    <div class="notes">
+      <p>Most people never look down. I do. There is a whole world of small, strange, beautiful animals a few steps from your door, and my job is to go find it and hand it to you in fifteen seconds.</p>
+      <div style="display:grid; gap:1rem">
+        <div class="field-card">
+          <h3>Real finds, no fakes</h3>
+          <p style="font-size:.98rem">Every critter is one I actually found and filmed. No stock clips.</p>
+        </div>
+        <div class="field-card">
+          <h3>Gentle with the wild</h3>
+          <p style="font-size:.98rem">Catch, film, and let it go. The animals come first, the video second.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="finds">
+  <div class="wrap">
+    <div class="eyebrow tag">02 · Latest finds</div>
+    <h2 style="color:var(--paper)">Straight from the trail.</h2>
+    <div class="grid3">
+      <article class="find"><span class="tag">Recent</span><p>Newest catch of the week</p></article>
+      <article class="find"><span class="tag">Popular</span><p>The one everyone shared</p></article>
+      <article class="find"><span class="tag">Wild</span><p>You won't believe this one</p></article>
+    </div>
+    <p class="note">// These tiles wire to real TikToks once the handle is set.</p>
+  </div>
+</section>
+
+<section class="follow">
+  <div class="wrap">
+    <span class="tag">03 · Come along</span>
+    <h2>New critters, every week.</h2>
+    <p>Hit follow and you'll never look at your backyard the same way again.</p>
+    <a class="btn btn-primary" href="https://www.tiktok.com/@b.a.t.exotics">Follow @b.a.t.exotics</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span class="mark">Bryce</span>
+    <span class="tag">Built by Gaskins Digital · jesse@gaskinsdigital.com</span>
+  </div>
+</footer>
+
+<script>
+  // Progressive enhancement only: content is already visible.
+  const els=document.querySelectorAll('.rise');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion:reduce)').matches){
+    const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+    els.forEach(el=>io.observe(el));
+  } else { els.forEach(el=>el.classList.add('in')); }
+</script>
+</body>
+</html>
